@@ -25,5 +25,7 @@
     "multer": "^2.5.0",
     "swagger-jsdoc": "^6.3.0",
     "swagger-ui-express": "^5.0.1"
+    "koa": "^3.3.0",
+    "koa-bodyparser": "^4.4.1"
   }
 }
